@@ -139,7 +139,7 @@ def checkout(user_id, token, recipient, address, points):
         order = conn.execute(
             """INSERT INTO orders
             (user_id, checkout_token, recipient_name, address, subtotal, points_spent, total)
-            VALUES (%s,%s,%s,%s,%s,%s) RETURNING id""",
+            VALUES (%s,%s,%s,%s,%s,%s,%s) RETURNING id""",
             (
                 user_id,
                 token,

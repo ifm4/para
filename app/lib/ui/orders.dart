@@ -215,13 +215,13 @@ class _OrderPageState extends State<OrderPage> {
                 context.tr('subtotal'),
                 value.subtotal.format(context.language),
               ),
-              PriceRow(context.tr('spent'), '\${value.spent}'),
+              PriceRow(context.tr('spent'), '${value.spent}'),
               PriceRow(
                 context.tr('total'),
                 value.total.format(context.language),
                 bold: true,
               ),
-              PriceRow(context.tr('earned'), '\${value.earned}'),
+              PriceRow(context.tr('earned'), '${value.earned}'),
               if (!widget.staff && value.canCancel)
                 OutlinedButton(
                   onPressed: StoreScope.of(context).busy
