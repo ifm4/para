@@ -1,0 +1,16 @@
+tools/
+server/.venv/
+server/.env
+server/__pycache__/
+server/**/__pycache__/
+app/.dart_tool/
+app/build/
+*.private.*
+*.jks
+app/android/key.properties
+server/.demo.json
+server/.pytest_cache/
+app/test_outputs/
+app/integration_test/screenshots/
+server/test_outputs/
+server/uv.lock

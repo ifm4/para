@@ -1,0 +1,41 @@
+{
+    "dart.flutterSdkPath": "D:/para/tools/flutter",
+    "dart.projectSearchDepth": 2,
+    "files.exclude": {
+        "tools": true,
+        "server/.venv": true,
+        "app/build": true,
+        "app/.dart_tool": true,
+    },
+    "terminal.integrated.env.windows": {
+        "PATH": "D:/para/tools/flutter/bin;D:/para/tools/android-sdk/platform-tools;D:/para/tools/android-sdk/emulator;D:/para/tools/android-studio/jbr/bin;${env:PATH}",
+        "JAVA_HOME": "D:/para/tools/android-studio/jbr",
+        "ANDROID_HOME": "D:/para/tools/android-sdk",
+        "ANDROID_AVD_HOME": "D:/para/tools/avd",
+        "PUB_CACHE": "D:\\para\\tools\\pub-cache",
+        "GRADLE_USER_HOME": "D:\\para\\tools\\gradle",
+        "TEMP": "D:\\para\\tools\\temp",
+        "TMP": "D:\\para\\tools\\temp",
+    },
+    "dart.env": {
+        "PUB_CACHE": "D:\\para\\tools\\pub-cache",
+        "GRADLE_USER_HOME": "D:\\para\\tools\\gradle",
+        "TEMP": "D:\\para\\tools\\temp",
+        "TMP": "D:\\para\\tools\\temp",
+    },
+    "dart.analysisExcludedFolders": [
+        "D:/para/tools",
+        "D:/para/server/.venv",
+    ],
+    "files.watcherExclude": {
+        "**/tools/**": true,
+        "**/.venv/**": true,
+    },
+    "search.exclude": {
+        "**/tools/**": true,
+        "**/.venv/**": true,
+    },
+    "git.ignoredRepositories": [
+        "E:/mobile_app/tools/flutter",
+    ],
+}
