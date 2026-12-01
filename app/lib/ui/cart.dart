@@ -11,8 +11,7 @@ class CartPage extends StatelessWidget {
   const CartPage({super.key});
   @override
   Widget build(BuildContext context) {
-    final store = StoreScope.of(context), cart = StoreScope.of(context
-    ).cart;
+    final store = StoreScope.of(context), cart = StoreScope.of(context).cart;
     if (cart == null || cart.items.isEmpty)
       return const Center(child: EmptyMessage());
     return RefreshIndicator(

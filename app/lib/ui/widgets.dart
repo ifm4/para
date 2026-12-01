@@ -13,9 +13,7 @@ Future<T?> act<T>(BuildContext context, Future<T> Function() action) async {
         return await action();
     } catch (error) {
         if (context.mounted) {
-            final text = error is ApiException
-                ? error.message
-                : context.tr('error');
+            final text = error is ApiException ? error.message : context.tr('error');
             ScaffoldMessenger.of(context).showSnackBar(
                 SnackBar(
                     content: Text(text == 'network' ? context.tr('network') : text),
@@ -26,7 +24,6 @@ Future<T?> act<T>(BuildContext context, Future<T> Function() action) async {
         store.busy = false;
         store.changed();
     }
-    return null;
 }
 Future<bool> confirm(BuildContext context, String message) async =>
     await showDialog<bool>(
@@ -172,9 +169,7 @@ class Field extends StatelessWidget {
             enabled: enabled,
             maxLines: lines,
             keyboardType: keyboard,
-            validator: (value) => value == null || value.trim().isEmpty
-                ? context.tr('fieldRequired')
-                : null,
+            validator: (value) => value == null || value.trim().isEmpty ? context.tr('fieldRequired') : null,
         ),
     );
 }
